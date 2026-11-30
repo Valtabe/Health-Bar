@@ -29,7 +29,6 @@ public class SmoothHealthBar : MonoBehaviour
 
     private void ChangeValue(float currentHealth, float maxHealth)
     {
-        Debug.Log("Изменилось здоровье");
         StopAllCoroutines();
         _healthSlider.maxValue = maxHealth;
         _changeValueCoroutine = StartCoroutine(ChangeCurrentVolumeSmooth(currentHealth));
